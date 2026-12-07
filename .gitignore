@@ -1,0 +1,5 @@
+build/
+vcr_test
+*.ppm
+*.wav
+.DS_Store
